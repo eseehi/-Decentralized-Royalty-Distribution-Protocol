@@ -319,7 +319,6 @@
         )
     )
 )
-
 ;; Update protocol fee (only contract owner)
 (define-public (update-protocol-fee (new-fee uint))
     (begin
