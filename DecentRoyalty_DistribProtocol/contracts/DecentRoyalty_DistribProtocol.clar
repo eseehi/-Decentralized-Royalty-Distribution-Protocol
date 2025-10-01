@@ -293,7 +293,6 @@
         (ok (var-get current-cycle))
     )
 )
-
 ;; Remove beneficiary (only project creator)
 (define-public (remove-beneficiary (project-id uint) (beneficiary principal))
     (let (
