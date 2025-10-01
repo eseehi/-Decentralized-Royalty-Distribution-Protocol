@@ -206,7 +206,6 @@
         )
     )
 )
-
 ;; Deposit royalties for a project
 (define-public (deposit-royalties (project-id uint) (amount uint))
     (let (
