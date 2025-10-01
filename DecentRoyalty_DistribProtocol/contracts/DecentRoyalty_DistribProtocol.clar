@@ -328,7 +328,6 @@
         (ok true)
     )
 )
-
 ;; Deactivate project (only project creator)
 (define-public (deactivate-project (project-id uint))
     (let (
