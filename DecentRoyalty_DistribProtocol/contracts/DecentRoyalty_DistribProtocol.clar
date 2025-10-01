@@ -248,7 +248,6 @@
         )
     )
 )
-
 ;; Claim royalties for a beneficiary
 (define-public (claim-royalties (project-id uint) (cycle uint))
     (let (
