@@ -179,7 +179,6 @@
         )
     )
 )
-
 ;; Update beneficiary percentage
 (define-public (update-beneficiary-percentage (project-id uint) (beneficiary principal) (new-percentage uint))
     (let (
