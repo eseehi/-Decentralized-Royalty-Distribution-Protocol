@@ -145,7 +145,6 @@
         )
     )
 )
-
 ;; Add beneficiary to a project
 (define-public (add-beneficiary (project-id uint) (beneficiary principal) (percentage uint))
     (let (
